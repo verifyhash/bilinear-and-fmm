@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Bilinear Rank-14 Multiplication in F_3[x]/(x^6 + 1) and Characteristic-3 Jet-Ring Convolutions"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/verifyhash/bilinear-and-fmm"
+doi: "10.5281/zenodo.25219402"

@@ -1,0 +1,32 @@
+{
+  "title": "Bilinear Rank-14 Multiplication in F_3[x]/(x^6 + 1) and Characteristic-3 Jet-Ring Convolutions",
+  "upload_type": "software",
+  "description": "Explicit non-symmetric rank-14 bilinear multiplication tensor over F_3 for the negacyclic convolution algebra C_6^- = F_3[x]/(x^6 + 1) ~= F_9[t]/(t^3), strictly improving the published upper bound 15 (Barbulescu et al. 2012; Wang 2026 Table 7) and narrowing the rank interval to [12, 14]. Includes a companion rank-8 tensor for F_9[t]/(t^2) and five exact characteristic-3 Frobenius-power CRT tensors for C_12 (rank 24), C_12^- (rank 28), C_24 (rank 52), F_3[x]/((x^4+1)^2) (rank 16), and F_3[x]/((x^8-1)^2) (rank 30), all certified across all d^3 structure constants by a standalone zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "bilinear complexity",
+    "tensor rank",
+    "finite fields",
+    "F_3",
+    "negacyclic convolution",
+    "polynomial multiplication",
+    "jet rings",
+    "Chinese remainder theorem",
+    "algebraic complexity"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/f3-negacyclic-c6-and-f9-jet-ring-bilinear-rank-records/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
