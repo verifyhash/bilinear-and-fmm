@@ -1,0 +1,30 @@
+{
+  "title": "Record Rank-65 Ternary Integer Bilinear Decomposition for 5x5 Skew+Diag Matrix Multiplication (ww-555)",
+  "upload_type": "software",
+  "description": "Explicit, exact, division-free bilinear decomposition of rank 65 with strictly ternary integer coefficients {-1, 0, +1} (valid over Z, Q, R, C, and every commutative ring) for the ww-555 structured matrix multiplication tensor (5x5 Skew+Diag by Skew+Diag, 15x15x25), strictly improving upon both the Z and Q rank-68 upper bounds of Khoruzhii, Gelss, and Pokutta (ISSAC 2026, arXiv:2511.10786) by -3 rank, -170 naive additions (432 vs 602), and max|coeff| 1 vs 4 (direct bilinear decomposition; recursive block count not enforced). Includes standalone zero-dependency exact integer verifier with fail-closed mutation control.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.1.0",
+  "keywords": [
+    "structured matrix multiplication",
+    "ww-555",
+    "bilinear complexity",
+    "tensor rank",
+    "canonical polyadic decomposition",
+    "skew-symmetric matrices",
+    "ternary integer schemes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-structured-mm-integer-ranks/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

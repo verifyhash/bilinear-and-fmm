@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-15T15:23:57Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "K. Khoruzhii, P. Gelß, and S. Pokutta, 'Faster Algorithms for Structured Matrix Multiplication , ISSAC '26 (pp. 227-236) / arXiv:2511.10786, https://github.com/khoruzhii/flip-cpd: rank 68 over Z (ww-555-rank68-rec-0-1-0-z.txt, max|coeff|=4, 602 naive additions) and rank 68 over Q (ww-555-rank68-rec-0-2-0-q.txt) for ww-555 (15x15x25).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2511.10786 (K. Khoruzhii, P. Gelß, and S. Pokutta, 'Faster Algorithms for Structured Matrix Multiplication , ISSAC '26, pp. 227-236, 2026 / arXiv:2511.10786)",
+    "https://github.com/khoruzhii/flip-cpd (Official companion repository for ISSAC 2026 structured matrix multiplication schemes and scripts/generator.py)",
+    "https://fmm.univ-lille.fr/ (A. Sedoglavic, Collection of Fast Matrix Multiplication Algorithms, Université de Lille)",
+    "https://eprint.iacr.org/ (Cryptology ePrint Archive — searched for skew-symmetric matrix multiplication rank/bilinear decompositions)",
+    "https://github.com/usnistgov/Circuits and https://github.com/Swapnil-jain/gf2m-circuits (Public cryptographic circuit benchmark repositories checked for completeness)",
+    "J.-G. Dumas, C. Pernet, and A. Sedoglavic, 'On fast multiplication of a matrix by its transpose' (2020) and A. Fawzi et al., 'Discovering faster matrix multiplication algorithms with reinforcement learning' (AlphaTensor, Nature 2022)"
+  ]
+}
