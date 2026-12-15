@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-15T15:44:21Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "K. Khoruzhii, P. Gelß, and S. Pokutta, 'Faster Algorithms for Structured Matrix Multiplication , https://arxiv.org/abs/2511.10786, https://github.com/khoruzhii/flip-cpd): rank 54 for uw-555 over Z (uw-555-rank54-rec-0-9-0-z.txt, max|c|=3, 385 naive additions) and rank 54 over Q (uw-555-rank54-rec-0-13-0-q.txt, 458 naive additions, denominators up to 20; uw-555-rank54-rec-1-12-0-q.txt, 502 naive additions, denominators up to 26). No published scheme with rank <= 53 for uw-555 was found across arXiv, ISSAC, fmm.univ-lille.fr, ePrint, or GitHub.",
+  "sources_checked": [
+    "K. Khoruzhii, P. Gelß, and S. Pokutta, 'Faster Algorithms for Structured Matrix Multiplication , ISSAC 2026 / arXiv:2511.10786 (https://arxiv.org/abs/2511.10786)",
+    "khoruzhii/flip-cpd public repository (https://github.com/khoruzhii/flip-cpd)",
+    "Catalogue of Fast Matrix Multiplication Algorithms, Université de Lille (https://fmm.univ-lille.fr/)",
+    "J.-G. Dumas, C. Pernet, and A. Sedoglavic, 'On fast multiplication of a matrix by its transpose', ISSAC 2020 / arXiv:2001.04109 (https://arxiv.org/abs/2001.04109)",
+    "IACR Cryptology ePrint Archive (https://eprint.iacr.org/)",
+    "NIST Circuits repository (https://github.com/usnistgov/Circuits) and Swapnil-jain/gf2m-circuits (https://github.com/Swapnil-jain/gf2m-circuits)"
+  ]
+}

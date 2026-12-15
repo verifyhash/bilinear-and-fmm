@@ -1,0 +1,24 @@
+{
+  "title": "Record Rank-53 Ternary Integer Bilinear Decomposition for 5x5 Upper-Triangular by Skew+Diag Matrix Multiplication (uw-555)",
+  "upload_type": "software",
+  "description": "Explicit, exact, division-free bilinear decomposition of rank 53 with strictly ternary integer coefficients {-1, 0, +1} (valid over Z, Q, R, C, and every commutative ring) for the uw-555 structured matrix multiplication tensor (5x5 Upper-Triangular by Skew+Diag, 15x15x25), strictly improving upon both the Z and Q rank-54 upper bounds of Khoruzhii, Gelss, and Pokutta (ISSAC 2026, arXiv:2511.10786) by -1 rank, -86 naive additions vs. Z (299 vs. 385; -159 vs. Q 458), and max|coeff| 1 vs. 3 over Z and division-free vs. Q (direct bilinear decomposition; recursive block count not enforced). Includes standalone zero-dependency exact integer verifier with fail-closed mutation control.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.2.0",
+  "keywords": [
+    "structured matrix multiplication",
+    "uw-555",
+    "bilinear complexity",
+    "tensor rank",
+    "canonical polyadic decomposition",
+    "upper-triangular matrices",
+    "skew-symmetric matrices",
+    "ternary integer schemes"
+  ],
+  "access_right": "open"
+}
